@@ -51,39 +51,39 @@ class VersionActivity : AppCompatActivity() {
         )
 
         findViewById<Button>(R.id.btn1).setOnClickListener {
-            textView.text = versionFeatures["Android 1.0"] + "\n\nCreated by Saurabh Shukla"
+            textView.text = versionFeatures["Android 1"] + "\n\nCreated by Saurabh Shukla"
         }
 
         findViewById<Button>(R.id.btn2).setOnClickListener {
-            textView.text = versionFeatures["Android 2.0"] + "\n\nCreated by Saurabh Shukla"
+            textView.text = versionFeatures["Android 2"] + "\n\nCreated by Saurabh Shukla"
         }
 
         findViewById<Button>(R.id.btn3).setOnClickListener {
-            textView.text = versionFeatures["Android 3.0"] + "\n\nCreated by Saurabh Shukla"
+            textView.text = versionFeatures["Android 3"] + "\n\nCreated by Saurabh Shukla"
         }
 
         findViewById<Button>(R.id.btn4).setOnClickListener {
-            textView.text = versionFeatures["Android 4.0"] + "\n\nCreated by Saurabh Shukla"
+            textView.text = versionFeatures["Android 4"] + "\n\nCreated by Saurabh Shukla"
         }
 
         findViewById<Button>(R.id.btn5).setOnClickListener {
-            textView.text = versionFeatures["Android 5.0"] + "\n\nCreated by Saurabh Shukla"
+            textView.text = versionFeatures["Android 5"] + "\n\nCreated by Saurabh Shukla"
         }
 
         findViewById<Button>(R.id.btn6).setOnClickListener {
-            textView.text = versionFeatures["Android 6.0"] + "\n\nCreated by Saurabh Shukla"
+            textView.text = versionFeatures["Android 6"] + "\n\nCreated by Saurabh Shukla"
         }
 
         findViewById<Button>(R.id.btn7).setOnClickListener {
-            textView.text = versionFeatures["Android 7.0"] + "\n\nCreated by Saurabh Shukla"
+            textView.text = versionFeatures["Android 7"] + "\n\nCreated by Saurabh Shukla"
         }
 
         findViewById<Button>(R.id.btn8).setOnClickListener {
-            textView.text = versionFeatures["Android 8.0"] + "\n\nCreated by Saurabh Shukla"
+            textView.text = versionFeatures["Android 8"] + "\n\nCreated by Saurabh Shukla"
         }
 
         findViewById<Button>(R.id.btn9).setOnClickListener {
-            textView.text = versionFeatures["Android 9.0"] + "\n\nCreated by Saurabh Shukla"
+            textView.text = versionFeatures["Android 9"] + "\n\nCreated by Saurabh Shukla"
         }
 
         findViewById<Button>(R.id.btn10).setOnClickListener {
