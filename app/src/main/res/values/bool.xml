@@ -1,0 +1,3 @@
+<resources>
+    <bool name="is_feature_enabled">true</bool>
+</resources>

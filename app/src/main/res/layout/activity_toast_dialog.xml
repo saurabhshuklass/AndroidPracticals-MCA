@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/btnToast"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show Toast"/>
+
+    <Button
+        android:id="@+id/btnSimpleDialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simple Dialog"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnPositiveDialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Positive Dialog"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnNegativeDialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Negative Dialog"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnNeutralDialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Neutral Dialog"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnAllDialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="All Buttons Dialog"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>
